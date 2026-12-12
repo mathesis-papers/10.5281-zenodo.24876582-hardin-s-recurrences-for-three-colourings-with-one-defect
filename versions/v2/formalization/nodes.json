@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:hardin229589:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "127baeda7738381906645b487166e5b586186943",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/127baeda7738381906645b487166e5b586186943/D5/S3/StatisticalMechanics/Potts/StripDefects/HardinA229589Strip.lean"
+      },
+      "lineage": "collected:hardin229589:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hardin229589",
+      "scope": "in_scope",
+      "statement": "For every \\(n\\ge13\\), writing \\(a(n)=a_4(n)\\),\n\\begin{align*}\na(n)={}&18a(n-1)-111a(n-2)+282a(n-3)\\\\\n       &{}-333a(n-4)+180a(n-5)-36a(n-6).\n\\end{align*}\nThe recurrence fails at \\(n=12\\). The least order of an eventual homogeneous constant-coefficient recurrence over \\(\\mathbb Q\\) for \\(a(n)\\) is six.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Hardin's recurrences for three-colourings with one defect",
+      "toolchain": null,
+      "version": 2,
+      "work": "hardin229589"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:hardin229589:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "127baeda7738381906645b487166e5b586186943",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/127baeda7738381906645b487166e5b586186943/D5/S3/StatisticalMechanics/Potts/StripDefects/HardinA229589Strip.lean"
+      },
+      "lineage": "collected:hardin229589:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hardin229589",
+      "scope": "in_scope",
+      "statement": "The 54 coefficients linked from the Formula field of A229592 give a recurrence for \\(a_7(n)\\) at every \\(n\\ge61\\); its residual at width 60 is \\(200901622235136\\). The least eventual order is 54.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Hardin's recurrences for three-colourings with one defect",
+      "toolchain": null,
+      "version": 2,
+      "work": "hardin229589"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:hardin229589:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "127baeda7738381906645b487166e5b586186943",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/127baeda7738381906645b487166e5b586186943/D5/S3/StatisticalMechanics/Potts/StripDefects/HardinA229589Strip.lean"
+      },
+      "lineage": "collected:hardin229589:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "hardin229589",
+      "scope": "in_scope",
+      "statement": "The least eventual order for \\(b_7(m)\\) is eight. From height \\(m=9\\) the coefficients in order of increasing lag are\n\\[\n(84,-2466,31428,-206469,750384,-1513404,1574640,-656100).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Hardin's recurrences for three-colourings with one defect",
+      "toolchain": null,
+      "version": 2,
+      "work": "hardin229589"
+    }
+  ]
+}

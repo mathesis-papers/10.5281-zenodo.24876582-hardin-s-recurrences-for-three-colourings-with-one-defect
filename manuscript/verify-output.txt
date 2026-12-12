@@ -1,0 +1,22 @@
+Height 1, width 5: 2 zero residual coordinates.
+Height 2, width 5: 4 zero residual coordinates.
+Height 3, width 7: 10 zero residual coordinates.
+Height 4, width 13: 28 zero residual coordinates.
+Height 4, widths 1–13: [0, 224, 2160, 19764, 167364, 1375152, 11035044, 87040260, 677327004, 5213798784, 39777273072, 301217858676, 2266655495148]
+Height 4, widths 1–3: full labelled enumeration agrees.
+Height 4, numerator coefficients from degree 0: [0, 224, -1872, 5748, -11796, 21876, -34776, 55368, -48204, 10764, 6480, -2592]
+Height 4, numerator modulo 1−9x+15x²−6x³: -12697/96, 33697/32, -18831/32.
+Height 4, residual at width 12: −2592.
+Height 5, width 19: 82 zero residual coordinates.
+Height 6, indices 27–270: 244 zero projected residuals.
+Height 7, residual at width 60: 200901622235136.
+Height 7, numerator and denominator are coprime modulo 103.
+Height 7, indices 61–790: 730 zero projected residuals.
+Width 2, indices 4–7: 4 zero projected residuals.
+Width 3, indices 3–12: 10 zero projected residuals.
+Width 4, indices 4–31: 28 zero projected residuals.
+Width 5, indices 5–86: 82 zero projected residuals.
+Width 6, indices 7–250: 244 zero projected residuals.
+Width 7, indices 9–738: 730 zero projected residuals.
+Width 7, numerator coefficients from degree 0: [96, -2340, 20220, -67860, 73980, -226152, 1351080, -1749600]
+Width 7, numerator and denominator are coprime modulo 101.

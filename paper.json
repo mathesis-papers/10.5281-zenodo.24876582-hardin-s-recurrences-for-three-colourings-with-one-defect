@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 66710,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "a4564ea57768865b46123b4fa997c3eb9e334c2660f8a445e53eeaf050053462",
+      "sha256": "a4564ea57768865b46123b4fa997c3eb9e334c2660f8a445e53eeaf050053462"
+    },
+    "source": {
+      "bytes": 11902,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "d8460be6e962fc4d75355404c352a0141774deba1f80690a5ee22a9691709472",
+      "sha256": "d8460be6e962fc4d75355404c352a0141774deba1f80690a5ee22a9691709472"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove Hardin's empirical recurrence in the Formula field of OEIS A229589 (revision 8) for every width n ≥ 13 by transferring column patterns with a one-defect budget. The reduced generating function gives least eventual order six and failure at width 12. For seven rows, Hardin's order-54 recurrence has sharp onset at width 61 and least eventual order 54. For seven columns, we give an order-eight recurrence valid from height nine and prove its minimality.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "127baeda7738381906645b487166e5b586186943",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/127baeda7738381906645b487166e5b586186943/D5/S3/StatisticalMechanics/Potts/StripDefects/HardinA229589Strip.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 66710,
+      "sha256": "a4564ea57768865b46123b4fa997c3eb9e334c2660f8a445e53eeaf050053462",
+      "url": "/api/v1/collected-papers/hardin229589/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-12T05:22:42.011261426Z",
+    "record": "hardin229589",
+    "repository_name": "10.5281-zenodo.24876582-hardin-s-recurrences-for-three-colourings-with-one-defect",
+    "source": {
+      "bytes": 11902,
+      "sha256": "d8460be6e962fc4d75355404c352a0141774deba1f80690a5ee22a9691709472",
+      "url": "/api/v1/collected-papers/hardin229589/files/source?version=2"
+    },
+    "title": "Hardin's recurrences for three-colourings with one defect",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-12T05:22:42.011261426Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "hardin229589"
+  }
+}

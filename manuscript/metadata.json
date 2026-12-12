@@ -1,0 +1,25 @@
+{
+  "id": "hardin229589",
+  "revision": 2,
+  "problem_ids": [
+    "hardin229589",
+    "hardin229588",
+    "hardin229590"
+  ],
+  "topic": "Fixed-height and fixed-width recurrences for canonical three-colourings with exactly one defect",
+  "title": "Hardin's recurrences for three-colourings with one defect",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We prove Hardin's empirical recurrence in the Formula field of OEIS A229589 (revision 8) for every width n ≥ 13 by transferring column patterns with a one-defect budget. The reduced generating function gives least eventual order six and failure at width 12. For seven rows, Hardin's order-54 recurrence has sharp onset at width 61 and least eventual order 54. For seven columns, we give an order-eight recurrence valid from height nine and prove its minimality.",
+  "summary": "The six-term recurrence at height four has sharp onset 13 and least eventual order six. The seven-row recurrence has sharp onset 61 and least eventual order 54; the seven-column counts obey a minimal order-eight recurrence from height nine. The remaining fixed-height and fixed-width formulas printed in Hardin's table follow by the same transfers.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/127baeda7738381906645b487166e5b586186943/D5/S3/StatisticalMechanics/Potts/StripDefects/HardinA229589Strip.lean"
+}
