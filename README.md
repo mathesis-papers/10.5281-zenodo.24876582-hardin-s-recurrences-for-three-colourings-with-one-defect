@@ -5,13 +5,15 @@
 We prove Hardin's empirical recurrence in the Formula field of OEIS A229589 (revision 8) for every width n ≥ 13 by transferring column patterns with a one-defect budget. The reduced generating function gives least eventual order six and failure at width 12. For seven rows, Hardin's order-54 recurrence has sharp onset at width 61 and least eventual order 54. For seven columns, we give an order-eight recurrence valid from height nine and prove its minimality.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24876583](https://doi.org/10.5281/zenodo.24876583)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24876582](https://doi.org/10.5281/zenodo.24876582)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [hardin229589](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin229589?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Hardin's recurrences for three-colourings with one defect. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/hardin229589?version=2
+Haobo Ma, Wenlin Zhang (2026). Hardin's recurrences for three-colourings with one defect. Mathesis, version 2. https://doi.org/10.5281/zenodo.24876583
 
 ## Statement progress
 
